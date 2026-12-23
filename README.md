@@ -2,6 +2,10 @@
 
 Chat que explica temas de inteligencia artificial, agentes y redes neuronales. Es un proyecto de la materia Sistemas Inteligentes, en la Universidad Autónoma de Occidente (UAdeO).
 
+**[Probar Astra en línea](https://astra-bujafzwyg5qlnhc84ay8cq.streamlit.app/)**
+
+Si la página dice que la app está dormida, presiona "Yes, get this app back up!" y espera a que cargue.
+
 ## Qué hace
 
 - Responde preguntas con la API de Gemini. Una instrucción de sistema define su tono y los temas de la materia.
