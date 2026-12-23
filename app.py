@@ -17,12 +17,13 @@ st.caption("UAdeO • Materia: Sistemas Inteligentes • Dra. Aiblis Susej Herre
 # ==============================================================================
 # 2. GESTIÓN SEGURA DE LA API KEY (LOCAL Y STREAMLIT CLOUD)
 # ==============================================================================
+# La clave se lee de los secretos de Streamlit y nunca se escribe en el código:
+# en local, de .streamlit/secrets.toml; en Streamlit Cloud, de la pestaña Secrets.
 try:
-    # Intenta leer la clave desde los secretos de Streamlit Cloud
     api_key = st.secrets["GEMINI_API_KEY"]
 except Exception:
-    # ⚠️ REEMPLAZA ESTA CADENA POR TU CLAVE REAL DE GOOGLE AI STUDIO PARA PRUEBAS LOCALES
-    api_key = "GEMINI_API_KEY"
+    st.error("Falta `GEMINI_API_KEY` en los *secrets* de Streamlit.")
+    st.stop()
 
 # ==============================================================================
 # 3. CONFIGURACIÓN DE PERSONALIDAD DEL BOT
